@@ -23,7 +23,6 @@
 - [Medium](https://github.com/mushoku-note-log/SNS-Medium)
 - [X（旧Twitter）](https://github.com/mushoku-note-log/SNS-X)
 - [Instagram](https://github.com/mushoku-note-log/SNS-Instagram)
-- [pixiv](https://github.com/mushoku-note-log/SNS-pixiv)
 - [ちちぷい（chichi-pui）](https://github.com/mushoku-note-log/SNS-chichipui)
 - [Aipictors](https://github.com/mushoku-note-log/SNS-Aipictors)
 - [SeaArt](https://github.com/mushoku-note-log/SNS-SeaArt)
